@@ -1,0 +1,3 @@
+[[IgnoredVulns]]
+id = "GHSA-848j-6mx2-7j84"
+reason = "elliptic 6.6.1 via ethers 5, no fixed release; nodes sign through SGX; removed by the ethers 6 migration"
