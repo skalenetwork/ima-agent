@@ -29,5 +29,9 @@
     "prettier": "^3.10.1",
     "rollup": "^4.68.2",
     "typescript": "6.0.3"
+  },
+  "resolutions": {
+    "minimatch": "^11.0.8",
+    "ws": "^8.23.1"
   }
 }
